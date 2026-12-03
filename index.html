@@ -8,22 +8,22 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="/css/style.css" />
 </head>
 <body>
   <!-- HEADER -->
   <header class="site-header" id="header">
     <div class="header-inner">
-      <a href="#home" class="logo">Sandra Littlefield</a>
+      <a href="/" class="logo">Sandra Littlefield</a>
       <span class="logo-divider" aria-hidden="true"></span>
       <nav class="nav" id="nav">
-        <a href="#home" class="active">HOME</a>
-        <a href="#about-book">ABOUT THE BOOK</a>
-        <a href="#mystery">THE MYSTERY</a>
-        <a href="#author">ABOUT THE AUTHOR</a>
-        <a href="#contact">CONTACT</a>
+        <a href="/" class="active">HOME</a>
+        <a href="/about-the-book/">ABOUT THE BOOK</a>
+        <a href="/the-mystery/">THE MYSTERY</a>
+        <a href="/about-the-author/">ABOUT THE AUTHOR</a>
+        <a href="/contact/">CONTACT</a>
       </nav>
-      <a href="#get-book" class="btn btn-maroon btn-sm header-cta">GET THE BOOK</a>
+      <a href="/get-the-book/" class="btn btn-maroon btn-sm header-cta">GET THE BOOK</a>
       <button class="nav-toggle" id="navToggle" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
@@ -32,7 +32,7 @@
 
   <!-- HERO -->
   <section class="hero" id="home">
-    <div class="hero-bg" style="background-image: url('assets/images/big-ben-night.jpg');"></div>
+    <div class="hero-bg" style="background-image: url('/assets/images/big-ben-night.jpg');"></div>
     <div class="hero-overlay"></div>
     <div class="hero-content">
       <div class="hero-text">
@@ -44,23 +44,16 @@
           murder lie in a crime from the past?
         </p>
         <div class="hero-actions">
-          <a href="#get-book" class="btn btn-maroon">GET YOUR COPY <span>&gt;</span></a>
-          <a href="#mystery" class="btn btn-outline">DISCOVER THE MYSTERY <span>&gt;</span></a>
+          <a href="/get-the-book/" class="btn btn-maroon">GET YOUR COPY <span>&gt;</span></a>
+          <a href="/the-mystery/" class="btn btn-outline">DISCOVER THE MYSTERY <span>&gt;</span></a>
         </div>
       </div>
       <div class="hero-book">
-        <div class="book-3d" aria-label="The Murder of Rupert Lansing book cover">
-          <div class="book-spine"></div>
-          <div class="book-cover">
-            <img src="assets/images/big-ben-night.jpg" alt="" />
-            <div class="book-cover-shade"></div>
-            <div class="book-cover-copy">
-              <p class="book-title-top">THE MURDER OF</p>
-              <h3 class="book-title">RUPERT<br />LANSING</h3>
-              <p class="book-author">SANDRA LITTLEFIELD</p>
-            </div>
-          </div>
-        </div>
+        <img
+          class="hero-book-cover"
+          src="/assets/images/book-cover-hero-dual.png"
+          alt="The Murder of Rupert Lansing front and back cover"
+        />
       </div>
     </div>
   </section>
@@ -83,7 +76,11 @@
   <section class="the-book" id="about-book">
     <div class="the-book-inner">
       <div class="the-book-media">
-        <img src="assets/images/books-props.jpg" alt="The Murder of Rupert Lansing with antique books and magnifying glass" />
+        <img
+          class="the-book-mockup"
+          src="/assets/images/book-section-cover.png"
+          alt="The Murder of Rupert Lansing book cover"
+        />
       </div>
       <div class="the-book-copy">
         <span class="eyebrow">THE BOOK</span>
@@ -93,10 +90,7 @@
           A compelling murder mystery that takes readers into the heart of a Scotland Yard investigation,
           where a modern-day killing uncovers a long-buried case with far-reaching consequences.
         </p>
-        <a href="#get-book" class="btn btn-maroon">GET YOUR COPY <span>&gt;</span></a>
-      </div>
-      <div class="the-book-side">
-        <img src="assets/images/foggy-detective.jpg" alt="Silhouette of a detective in a foggy London alley" />
+        <a href="/get-the-book/" class="btn btn-maroon">GET YOUR COPY <span>&gt;</span></a>
       </div>
     </div>
   </section>
@@ -162,7 +156,7 @@
 
   <!-- QUOTE / ATMOSPHERE -->
   <section class="quote-banner">
-    <div class="quote-bg" style="background-image: url('assets/images/london-thames.jpg');"></div>
+    <div class="quote-bg" style="background-image: url('/assets/images/london-thames.jpg');"></div>
     <div class="quote-overlay"></div>
     <div class="container">
       <blockquote>
@@ -178,8 +172,8 @@
     <div class="container">
       <div class="author-grid">
         <div class="author-photo">
-          <img class="author-photo-main" src="assets/images/red-telephone.jpg" alt="Classic red London telephone booth" />
-          <img class="author-photo-secondary" src="assets/images/big-ben-fog.jpg" alt="Foggy Big Ben in London" />
+          <img class="author-photo-main" src="/assets/images/red-telephone.jpg" alt="Classic red London telephone booth" />
+          <img class="author-photo-secondary" src="/assets/images/big-ben-fog.jpg" alt="Foggy Big Ben in London" />
           <div class="author-photo-fade" aria-hidden="true"></div>
         </div>
         <div class="author-copy">
@@ -247,11 +241,11 @@
 
   <!-- FINAL CTA -->
   <section class="final-cta" id="get-book">
-    <div class="final-cta-bg" style="background-image: url('assets/images/silhouette-walk.jpg');"></div>
+    <div class="final-cta-bg" style="background-image: url('/assets/images/silhouette-walk.jpg');"></div>
     <div class="final-cta-overlay"></div>
     <div class="final-cta-content">
       <h2><em>The Past Holds Secrets.<br />The Present Demands Answers.</em></h2>
-      <a href="#" class="btn btn-maroon btn-lg">GET YOUR COPY <span>&gt;</span></a>
+      <a href="/get-the-book/" class="btn btn-maroon btn-lg">GET YOUR COPY <span>&gt;</span></a>
     </div>
   </section>
 
@@ -260,23 +254,23 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="#home" class="logo">Sandra Littlefield</a>
+          <a href="/" class="logo">Sandra Littlefield</a>
           <p class="footer-tag">AUTHOR OF CRIME &amp; MYSTERY FICTION</p>
           <span class="accent-line" aria-hidden="true"></span>
         </div>
         <div class="footer-links">
           <h4>Quick Links</h4>
-          <a href="#home">Home</a>
-          <a href="#about-book">About the Book</a>
-          <a href="#mystery">The Mystery</a>
-          <a href="#author">About the Author</a>
-          <a href="#contact">FAQ</a>
-          <a href="#contact">Contact</a>
+          <a href="/">Home</a>
+          <a href="/about-the-book/">About the Book</a>
+          <a href="/the-mystery/">The Mystery</a>
+          <a href="/about-the-author/">About the Author</a>
+          <a href="/contact/">FAQ</a>
+          <a href="/contact/">Contact</a>
         </div>
         <div class="footer-cta">
           <h4>Get Your Copy</h4>
           <p>Order The Murder of Rupert Lansing today and uncover the truth behind the mystery.</p>
-          <a href="#get-book" class="btn btn-maroon btn-sm">GET THE BOOK <span>&gt;</span></a>
+          <a href="/get-the-book/" class="btn btn-maroon btn-sm">GET THE BOOK <span>&gt;</span></a>
         </div>
         <div class="footer-social">
           <h4>Stay Connected</h4>
@@ -303,6 +297,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="/js/main.js?v=cleanurl"></script>
 </body>
 </html>
